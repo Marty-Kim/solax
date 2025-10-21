@@ -1,0 +1,112 @@
+.container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding: 1.5rem;
+  margin: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgb(var(--foreground-rgb));
+}
+
+.empty {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: rgb(var(--foreground-rgb));
+  opacity: 0.6;
+}
+
+.emptyHint {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.roomList {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.roomItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+}
+
+.roomItem:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.roomItem.active {
+  background: linear-gradient(90deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
+  border-left: 4px solid #667eea;
+}
+
+.roomInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.roomName {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: rgb(var(--foreground-rgb));
+}
+
+.lastMessage {
+  font-size: 0.875rem;
+  color: rgb(var(--foreground-rgb));
+  opacity: 0.7;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.roomMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  margin-left: 1rem;
+}
+
+.participants {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  background: rgba(102, 126, 234, 0.2);
+  color: rgb(var(--foreground-rgb));
+}
+
+.timestamp {
+  font-size: 0.75rem;
+  color: rgb(var(--foreground-rgb));
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .roomItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .roomMeta {
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    margin-left: 0;
+  }
+}
+

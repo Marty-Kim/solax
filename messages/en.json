@@ -1,0 +1,50 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit"
+  },
+  "home": {
+    "title": "Welcome to Solax",
+    "description": "Project has been successfully initialized!"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "chat": {
+    "selectRegion": "Select Region",
+    "selectLanguage": "Select Language",
+    "typeMessage": "Type a message...",
+    "send": "Send",
+    "online": "Online",
+    "participants": "Participants",
+    "locationPermission": "Location permission required",
+    "enableLocation": "Enable Location",
+    "detectingLocation": "Detecting location...",
+    "chatRooms": "Chat Rooms",
+    "joinRoom": "Join Room",
+    "leaveRoom": "Leave Room"
+  },
+  "regions": {
+    "nusa_dua": "Nusa Dua",
+    "uluwatu": "Uluwatu",
+    "jimbaran": "Jimbaran",
+    "kuta": "Kuta",
+    "canggu": "Canggu",
+    "seminyak": "Seminyak",
+    "pererenan": "Pererenan",
+    "sanur": "Sanur",
+    "kerobokan": "Kerobokan",
+    "ubud": "Ubud",
+    "other": "Other"
+  }
+}
+

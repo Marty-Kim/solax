@@ -1,0 +1,50 @@
+{
+  "common": {
+    "welcome": "환영합니다",
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다",
+    "success": "성공했습니다",
+    "cancel": "취소",
+    "confirm": "확인",
+    "save": "저장",
+    "delete": "삭제",
+    "edit": "수정"
+  },
+  "home": {
+    "title": "Solax에 오신 것을 환영합니다",
+    "description": "프로젝트가 성공적으로 초기화되었습니다!"
+  },
+  "navigation": {
+    "home": "홈",
+    "about": "소개",
+    "contact": "연락처"
+  },
+  "chat": {
+    "selectRegion": "지역 선택",
+    "selectLanguage": "언어 선택",
+    "typeMessage": "메시지를 입력하세요...",
+    "send": "전송",
+    "online": "온라인",
+    "participants": "참여자",
+    "locationPermission": "위치 권한이 필요합니다",
+    "enableLocation": "위치 서비스 활성화",
+    "detectingLocation": "위치를 감지하는 중...",
+    "chatRooms": "채팅방",
+    "joinRoom": "채팅방 참여",
+    "leaveRoom": "채팅방 나가기"
+  },
+  "regions": {
+    "nusa_dua": "누사두아",
+    "uluwatu": "울루와뚜",
+    "jimbaran": "짐바란",
+    "kuta": "꾸따",
+    "canggu": "짱구",
+    "seminyak": "스미냑",
+    "pererenan": "페레레난",
+    "sanur": "사누르",
+    "kerobokan": "끄로보칸",
+    "ubud": "우붓",
+    "other": "기타"
+  }
+}
+

@@ -1,0 +1,31 @@
+{
+  "common": {
+    "welcome": "欢迎",
+    "loading": "加载中...",
+    "error": "发生错误",
+    "success": "成功",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑"
+  },
+  "home": {
+    "title": "欢迎来到 Solax",
+    "description": "项目已成功初始化！"
+  },
+  "navigation": {
+    "home": "首页",
+    "about": "关于",
+    "contact": "联系方式"
+  },
+  "chat": {
+    "selectRegion": "选择地区",
+    "selectLanguage": "选择语言",
+    "typeMessage": "输入消息...",
+    "send": "发送",
+    "online": "在线",
+    "participants": "参与者"
+  }
+}
+
